@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7e9">
+  <meta name="description" content="Pequenos Caminhos: uma aventura curta e carinhosa para conhecer os ensinamentos de Jesus brincando.">
+  <title>Pequenos Caminhos — uma aventura com Jesus</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app" id="app">
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Pequenos Caminhos — início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 39C10 31 8 19 15 11c5-5 12-3 14 3 4-4 11-3 13 3 3 8-5 17-18 22Z" fill="#8fcf83" stroke="#3e8d73" stroke-width="2.5"/><path d="M13 36c7-10 13-15 23-21" fill="none" stroke="#fff8dd" stroke-width="2.4" stroke-linecap="round"/><path d="M21 23c-5-1-8-4-9-8m15 7c4-1 7-4 8-8" fill="none" stroke="#fff8dd" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-copy"><strong>PEQUENOS CAMINHOS</strong><small>uma aventura com Jesus</small></span>
+      </a>
+      <div class="top-actions">
+        <button class="icon-button" id="sound-toggle" type="button" aria-label="Desligar narração" title="Ligar ou desligar narração">
+          <span id="sound-icon" aria-hidden="true">♫</span><span class="sound-label" id="sound-label">Som ligado</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="intro-row" aria-label="Instruções">
+      <div>
+        <p class="eyebrow">UM MUNDINHO PARA EXPLORAR</p>
+        <h1>Vamos passear?</h1>
+        <p class="intro-copy">Toque em um lugar para visitar. No caminho, toque no chão para caminhar.</p>
+      </div>
+      <div class="sun-doodle" aria-hidden="true"><span>☀</span><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="game-layout" aria-label="Mundo do jogo">
+      <div class="world-frame">
+        <div class="world-topline">
+          <span class="world-tag"><span class="tiny-leaf">✿</span> Jardim da Galileia</span>
+          <span class="world-hint" id="world-hint">Escolha um lugar para começar!</span>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="world" width="720" height="900" aria-label="Mundo ilustrado. Toque no caminho para caminhar e nos lugares para começar uma atividade."></canvas>
+          <div class="canvas-bottom-hint" aria-hidden="true"><span>👆</span> Toque para caminhar</div>
+        </div>
+        <div class="world-footer">
+          <span class="path-dot"></span>
+          <span>Um passeio tranquilo, no seu ritmo.</span>
+          <span class="world-footer-flower" aria-hidden="true">✿</span>
+        </div>
+      </div>
+
+      <aside class="side-panel" aria-label="Lugares para visitar">
+        <div class="panel-heading">
+          <div><p class="eyebrow">TRÊS PEQUENOS PASSOS</p><h2>Para onde vamos?</h2></div>
+          <span class="panel-sparkle" aria-hidden="true">✦</span>
+        </div>
+        <button class="place-card place-jesus" data-go="jesus" type="button">
+          <span class="place-illustration jesus-illustration" aria-hidden="true"><span class="glow"></span><span class="figure">✧</span></span>
+          <span class="place-text"><strong>O encontro com Jesus</strong><small>Uma história de amor</small></span>
+          <span class="place-arrow" aria-hidden="true">›</span>
+          <span class="done-mark" aria-hidden="true">✓</span>
+        </button>
+        <button class="place-card place-home" data-go="home" type="button">
+          <span class="place-illustration home-illustration" aria-hidden="true"><span class="mini-house">⌂</span></span>
+          <span class="place-text"><strong>Um gesto em casa</strong><small>Vamos preparar a mesa</small></span>
+          <span class="place-arrow" aria-hidden="true">›</span>
+          <span class="done-mark" aria-hidden="true">✓</span>
+        </button>
+        <button class="place-card place-family" data-go="family" type="button">
+          <span class="place-illustration family-illustration" aria-hidden="true"><span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span></span>
+          <span class="place-text"><strong>Brincar em família</strong><small>Uma brincadeira juntinhos</small></span>
+          <span class="place-arrow" aria-hidden="true">›</span>
+          <span class="done-mark" aria-hidden="true">✓</span>
+        </button>
+        <div class="progress-panel">
+          <div class="progress-copy"><strong>Nosso passeio</strong><span id="progress-text">0 de 3 histórias</span></div>
+          <div class="progress-track" aria-label="Progresso das atividades"><span id="progress-fill"></span></div>
+          <div class="progress-leaves" aria-hidden="true"><i>✿</i><i>✿</i><i>✿</i></div>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="page-footer">
+      <span>Feito com carinho para pequenas descobertas.</span>
+      <span>♡</span>
+    </footer>
+  </main>
+
+  <!-- Boas-vindas -->
+  <section class="overlay intro-overlay" id="welcome" aria-modal="true" role="dialog" aria-labelledby="welcome-title">
+    <div class="dialog-card welcome-card">
+      <div class="welcome-art" aria-hidden="true">
+        <span class="welcome-cloud cloud-a"></span><span class="welcome-cloud cloud-b"></span>
+        <span class="welcome-sun">☀</span><span class="welcome-hill hill-a"></span><span class="welcome-hill hill-b"></span>
+        <span class="welcome-flower flower-a">✿</span><span class="welcome-flower flower-b">✿</span>
+      </div>
+      <div class="welcome-content">
+        <p class="eyebrow">BEM-VINDO AO JARDIM</p>
+        <h2 id="welcome-title">Uma aventura de carinho!</h2>
+        <p>Vamos conhecer Jesus, ajudar em casa e brincar juntinhos?</p>
+        <button class="primary-button" id="start-game" type="button">Começar passeio <span aria-hidden="true">→</span></button>
+        <small>Uma aventura curtinha, feita para brincar sem pressa.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- Atividade -->
+  <section class="overlay hidden" id="mission-modal" aria-modal="true" role="dialog" aria-labelledby="mission-title">
+    <div class="dialog-card mission-card">
+      <div class="dialog-top">
+        <span class="chapter-pill" id="mission-chapter">UM PEQUENO PASSO</span>
+        <button class="close-button" id="close-mission" type="button" aria-label="Voltar ao jardim">×</button>
+      </div>
+      <div class="mission-heading">
+        <div class="mission-emblem" id="mission-emblem" aria-hidden="true">✿</div>
+        <div><h2 id="mission-title">Vamos brincar?</h2><p id="mission-instruction">Toque nos desenhos para começar.</p></div>
+      </div>
+      <div class="activity-board" id="activity-board"></div>
+      <div class="narration-card" id="narration-card">
+        <span class="narration-avatar" aria-hidden="true">♫</span>
+        <p id="narration-text">Vamos fazer isso juntos!</p>
+        <button class="listen-button" id="listen-again" type="button" aria-label="Ouvir novamente">▶</button>
+      </div>
+      <button class="primary-button mission-continue" id="mission-continue" type="button" disabled>Continuar <span aria-hidden="true">→</span></button>
+    </div>
+  </section>
+
+  <!-- Encerramento -->
+  <section class="overlay hidden" id="ending-modal" aria-modal="true" role="dialog" aria-labelledby="ending-title">
+    <div class="dialog-card ending-card">
+      <div class="ending-art" aria-hidden="true"><span class="ending-sun">☀</span><span class="ending-flower ef1">✿</span><span class="ending-flower ef2">✿</span><span class="ending-heart">♡</span></div>
+      <p class="eyebrow">FIM DO PASSEIO</p>
+      <h2 id="ending-title">Que passeio bonito!</h2>
+      <p>Jesus ensinou a amar. Você também pode espalhar carinho com sua família!</p>
+      <div class="ending-note"><span aria-hidden="true">🏡</span><span>Agora, que tal contar para alguém da sua família uma coisa bonita que você aprendeu?</span></div>
+      <button class="primary-button" id="finish-game" type="button">Terminar passeio <span aria-hidden="true">♡</span></button>
+    </div>
+  </section>
+
+  <section class="overlay hidden" id="goodbye-modal" aria-modal="true" role="dialog" aria-labelledby="goodbye-title">
+    <div class="dialog-card goodbye-card">
+      <div class="goodbye-sparkle" aria-hidden="true">✦</div>
+      <h2 id="goodbye-title">Até a próxima aventura!</h2>
+      <p>Foi muito bom caminhar com você.</p>
+      <div class="goodbye-garden" aria-hidden="true">🌷　🌼　🌿　🌻</div>
+      <small>Um abraço cheio de carinho.</small>
+    </div>
+  </section>
+
+  <script src="game.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="384" viewBox="0 0 512 384">
+  <defs>
+    <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#FFD9B4"/><stop offset="1" stop-color="#EBAA7A"/></linearGradient>
+    <linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#43C7BA"/><stop offset="1" stop-color="#198C91"/></linearGradient>
+    <linearGradient id="robe" x2="0" y2="1"><stop stop-color="#FFFDF0"/><stop offset="1" stop-color="#E6E2CF"/></linearGradient>
+    <linearGradient id="hair" x2="0" y2="1"><stop stop-color="#6A3C2C"/><stop offset="1" stop-color="#3E2926"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <!-- 0: child protagonist, resting -->
+  <g transform="translate(0 0)" stroke="#3B3944" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M46 94 L44 108 Q48 114 59 110 L61 96Z" fill="#F5B34F"/><path d="M67 96 L69 108 Q77 113 86 107 L80 93Z" fill="#F5B34F"/>
+    <path d="M42 59 Q64 47 86 59 L91 94 Q64 107 37 94Z" fill="url(#shirt)"/>
+    <path d="M43 66 Q32 75 31 88 Q33 93 39 90 L51 75" fill="#EBAA7A"/><path d="M85 66 Q96 74 97 87 Q94 93 89 90 L78 75" fill="#EBAA7A"/>
+    <path d="M39 54 Q39 31 64 28 Q90 31 89 55 Q85 70 64 72 Q43 69 39 54Z" fill="url(#skin)"/>
+    <path d="M39 50 Q35 31 53 24 Q74 17 88 35 L91 49 Q84 42 78 38 Q64 49 42 45Z" fill="url(#hair)"/>
+    <path d="M45 53 Q44 50 49 50 M75 50 Q80 50 81 53" fill="none" stroke="#49312B" stroke-width="3"/>
+    <circle cx="52" cy="54" r="2.7" fill="#3B3944" stroke="none"/><circle cx="76" cy="54" r="2.7" fill="#3B3944" stroke="none"/>
+    <path d="M57 62 Q64 67 71 62" fill="none" stroke="#A6534F" stroke-width="2.6"/>
+    <path d="M47 78 Q64 84 81 78" fill="none" stroke="#B9F1E8" stroke-width="3" opacity=".7"/>
+  </g>
+  <!-- 1: child walking frame A -->
+  <g transform="translate(128 0)" stroke="#3B3944" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M48 91 L34 106 Q39 114 50 108 L62 95Z" fill="#F5B34F"/><path d="M66 94 L77 105 Q88 108 90 101 L79 88Z" fill="#F5B34F"/>
+    <path d="M42 59 Q64 47 86 59 L91 94 Q64 107 37 94Z" fill="url(#shirt)"/>
+    <path d="M43 66 Q31 75 28 84 Q31 90 38 88 L51 76" fill="#EBAA7A"/><path d="M85 66 Q98 74 100 84 Q97 91 91 87 L78 75" fill="#EBAA7A"/>
+    <path d="M39 54 Q39 31 64 28 Q90 31 89 55 Q85 70 64 72 Q43 69 39 54Z" fill="url(#skin)"/>
+    <path d="M39 50 Q35 31 53 24 Q74 17 88 35 L91 49 Q84 42 78 38 Q64 49 42 45Z" fill="url(#hair)"/>
+    <circle cx="52" cy="54" r="2.7" fill="#3B3944" stroke="none"/><circle cx="76" cy="54" r="2.7" fill="#3B3944" stroke="none"/>
+    <path d="M57 62 Q64 67 71 62" fill="none" stroke="#A6534F" stroke-width="2.6"/>
+  </g>
+  <!-- 2: child walking frame B -->
+  <g transform="translate(256 0)" stroke="#3B3944" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M45 94 L46 108 Q51 113 61 109 L62 96Z" fill="#F5B34F"/><path d="M68 95 L65 108 Q73 115 84 108 L81 94Z" fill="#F5B34F"/>
+    <path d="M42 59 Q64 47 86 59 L91 94 Q64 107 37 94Z" fill="url(#shirt)"/>
+    <path d="M43 66 Q31 73 32 87 Q35 93 41 88 L51 75" fill="#EBAA7A"/><path d="M85 66 Q97 74 96 88 Q92 94 87 90 L78 75" fill="#EBAA7A"/>
+    <path d="M39 54 Q39 31 64 28 Q90 31 89 55 Q85 70 64 72 Q43 69 39 54Z" fill="url(#skin)"/>
+    <path d="M39 50 Q35 31 53 24 Q74 17 88 35 L91 49 Q84 42 78 38 Q64 49 42 45Z" fill="url(#hair)"/>
+    <circle cx="52" cy="54" r="2.7" fill="#3B3944" stroke="none"/><circle cx="76" cy="54" r="2.7" fill="#3B3944" stroke="none"/>
+    <path d="M57 62 Q64 67 71 62" fill="none" stroke="#A6534F" stroke-width="2.6"/>
+  </g>
+  <!-- 3: happy child -->
+  <g transform="translate(384 0)" stroke="#3B3944" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M45 94 L43 108 Q49 114 60 109 L61 96Z" fill="#F5B34F"/><path d="M67 96 L69 108 Q76 114 86 107 L80 94Z" fill="#F5B34F"/>
+    <path d="M42 59 Q64 47 86 59 L91 94 Q64 107 37 94Z" fill="url(#shirt)"/>
+    <path d="M43 66 Q29 57 25 48 Q28 42 34 47 L52 64" fill="#EBAA7A"/><path d="M85 66 Q99 57 103 48 Q100 42 94 47 L77 64" fill="#EBAA7A"/>
+    <path d="M39 54 Q39 31 64 28 Q90 31 89 55 Q85 70 64 72 Q43 69 39 54Z" fill="url(#skin)"/>
+    <path d="M39 50 Q35 31 53 24 Q74 17 88 35 L91 49 Q84 42 78 38 Q64 49 42 45Z" fill="url(#hair)"/>
+    <path d="M49 54 Q53 49 57 54 M72 54 Q76 49 80 54" fill="none" stroke="#3B3944" stroke-width="3"/>
+    <path d="M55 62 Q64 72 74 62" fill="none" stroke="#A6534F" stroke-width="3"/>
+  </g>
+  <!-- 4: protagonist from behind (face never visible) -->
+  <g transform="translate(0 128)" stroke="#3B3944" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M46 94 L44 108 Q49 114 60 110 L61 96Z" fill="#F5B34F"/><path d="M67 96 L69 108 Q77 113 86 107 L80 93Z" fill="#F5B34F"/>
+    <path d="M42 59 Q64 47 86 59 L91 94 Q64 107 37 94Z" fill="url(#shirt)"/>
+    <path d="M39 52 Q39 27 64 24 Q90 28 90 54 L86 65 Q64 74 42 64Z" fill="url(#hair)"/>
+    <path d="M45 69 Q64 77 83 69" fill="none" stroke="#76E0D0" stroke-width="4"/>
+  </g>
+  <!-- 5: Jesus, seen only from behind; face intentionally not depicted -->
+  <g transform="translate(128 128)" stroke="#8D806F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="114" rx="35" ry="8" fill="#456C4B" opacity=".17" stroke="none"/>
+    <ellipse cx="64" cy="42" rx="43" ry="39" fill="#FFE8A6" opacity=".45" filter="url(#soft)" stroke="none"/>
+    <path d="M40 61 Q64 49 88 61 L97 106 Q64 122 31 106Z" fill="url(#robe)"/>
+    <path d="M49 67 Q30 72 25 89 Q27 95 34 92 L53 78" fill="#E9C9A9"/>
+    <path d="M79 67 Q98 72 103 89 Q101 95 94 92 L75 78" fill="#E9C9A9"/>
+    <path d="M44 28 Q42 7 64 7 Q87 7 85 29 L83 45 Q64 60 45 45Z" fill="#6A4937" stroke="#594237"/>
+    <path d="M44 27 Q48 10 64 10 Q82 10 85 28 Q77 20 72 19 Q63 27 47 24Z" fill="#8A5A3D" stroke="none"/>
+    <path d="M62 58 L64 106" stroke="#C9BDA7" stroke-width="3"/>
+    <path d="M53 72 Q64 80 75 72" fill="none" stroke="#D5C9B5" stroke-width="3"/>
+  </g>
+  <!-- 6: mother -->
+  <g transform="translate(256 128)" stroke="#4B3943" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M42 57 Q64 47 86 57 L94 105 Q64 119 34 105Z" fill="#E77D91"/>
+    <path d="M44 63 Q30 76 32 91 Q36 97 42 91 L53 75" fill="#D99B75"/><path d="M84 63 Q97 76 96 91 Q92 97 86 91 L75 75" fill="#D99B75"/>
+    <path d="M39 52 Q37 27 64 25 Q91 27 89 56 L84 71 Q64 79 43 68Z" fill="#58362F"/>
+    <path d="M42 47 Q46 29 64 30 Q82 29 87 47 Q83 62 75 65 L72 47 Q60 58 45 55Z" fill="#7A4A38" stroke="none"/>
+    <path d="M47 55 Q47 35 64 34 Q82 35 82 55 Q79 70 64 71 Q49 69 47 55Z" fill="url(#skin)"/>
+    <circle cx="55" cy="55" r="2.5" fill="#3B3944" stroke="none"/><circle cx="74" cy="55" r="2.5" fill="#3B3944" stroke="none"/>
+    <path d="M57 63 Q64 68 71 63" fill="none" stroke="#A6534F" stroke-width="2.5"/>
+    <path d="M51 85 Q64 91 77 85" fill="none" stroke="#F9BBC6" stroke-width="3"/>
+  </g>
+  <!-- 7: father -->
+  <g transform="translate(384 128)" stroke="#3C3A43" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M40 58 Q64 46 88 58 L94 105 Q64 118 34 105Z" fill="#E3A34C"/>
+    <path d="M43 66 Q29 76 31 91 Q35 97 41 91 L52 75" fill="#C98D68"/><path d="M85 66 Q99 76 97 91 Q93 97 87 91 L76 75" fill="#C98D68"/>
+    <path d="M39 53 Q39 27 64 26 Q89 27 89 55 Q85 70 64 72 Q43 69 39 53Z" fill="url(#skin)"/>
+    <path d="M39 47 Q38 28 58 23 Q81 19 90 39 L88 48 Q72 40 57 42 Q47 44 39 47Z" fill="#4E372F"/>
+    <path d="M47 62 Q64 70 81 62" fill="none" stroke="#785145" stroke-width="3"/>
+    <circle cx="53" cy="54" r="2.5" fill="#3B3944" stroke="none"/><circle cx="76" cy="54" r="2.5" fill="#3B3944" stroke="none"/>
+    <path d="M57 64 Q64 68 71 64" fill="none" stroke="#A6534F" stroke-width="2.5"/>
+  </g>
+  <!-- 8: child with yellow tunic -->
+  <g transform="translate(0 256)" stroke="#3B3944" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M45 94 L44 108 Q50 114 60 109 L61 96Z" fill="#8A5C43"/><path d="M67 96 L69 108 Q76 114 85 107 L80 94Z" fill="#8A5C43"/>
+    <path d="M42 59 Q64 47 86 59 L91 94 Q64 107 37 94Z" fill="#F1C75B"/>
+    <path d="M43 66 Q31 75 30 87 Q34 94 40 89 L52 75" fill="#C98D68"/><path d="M85 66 Q97 74 98 87 Q94 94 88 89 L77 75" fill="#C98D68"/>
+    <path d="M39 54 Q39 31 64 28 Q90 31 89 55 Q85 70 64 72 Q43 69 39 54Z" fill="#C98D68"/>
+    <path d="M39 50 Q35 31 53 24 Q74 17 88 35 L91 49 Q84 42 78 38 Q64 49 42 45Z" fill="#2F2928"/>
+    <circle cx="52" cy="54" r="2.7" fill="#3B3944" stroke="none"/><circle cx="76" cy="54" r="2.7" fill="#3B3944" stroke="none"/>
+    <path d="M57 62 Q64 67 71 62" fill="none" stroke="#7D4744" stroke-width="2.6"/>
+  </g>
+  <!-- 9: child with coral tunic -->
+  <g transform="translate(128 256)" stroke="#3B3944" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M45 94 L43 108 Q50 114 60 109 L61 96Z" fill="#F5B34F"/><path d="M67 96 L69 108 Q76 114 86 107 L80 94Z" fill="#F5B34F"/>
+    <path d="M42 59 Q64 47 86 59 L91 94 Q64 107 37 94Z" fill="#E98578"/>
+    <path d="M43 66 Q30 74 31 87 Q34 94 40 89 L52 75" fill="#F1C69F"/><path d="M85 66 Q98 74 97 87 Q94 94 88 89 L77 75" fill="#F1C69F"/>
+    <path d="M39 54 Q39 31 64 28 Q90 31 89 55 Q85 70 64 72 Q43 69 39 54Z" fill="#F1C69F"/>
+    <path d="M39 50 Q35 31 53 24 Q74 17 88 35 L91 49 Q84 42 78 38 Q64 49 42 45Z" fill="#70442F"/>
+    <circle cx="52" cy="54" r="2.7" fill="#3B3944" stroke="none"/><circle cx="76" cy="54" r="2.7" fill="#3B3944" stroke="none"/>
+    <path d="M57 62 Q64 67 71 62" fill="none" stroke="#A6534F" stroke-width="2.6"/>
+  </g>
+  <!-- 10: small friendly dog -->
+  <g transform="translate(256 256)" stroke="#644734" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="111" rx="35" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M38 74 Q27 61 22 72 Q18 88 34 91" fill="#B87949"/>
+    <path d="M42 79 Q64 65 86 79 L86 105 Q64 116 42 105Z" fill="#D99A62"/>
+    <path d="M47 98 L46 109 Q51 114 57 109 L57 100 M71 99 L71 109 Q78 114 83 108 L81 98" fill="#C88A55"/>
+    <path d="M38 65 Q39 40 64 39 Q89 40 90 65 Q87 84 64 85 Q41 84 38 65Z" fill="#D99A62"/>
+    <path d="M43 49 Q31 38 28 53 Q27 68 44 70Z" fill="#B87949"/><path d="M85 49 Q97 38 100 53 Q101 68 84 70Z" fill="#B87949"/>
+    <circle cx="54" cy="62" r="3" fill="#382D29" stroke="none"/><circle cx="75" cy="62" r="3" fill="#382D29" stroke="none"/>
+    <ellipse cx="64" cy="72" rx="7" ry="5" fill="#44312C" stroke="none"/>
+    <path d="M58 79 Q64 85 70 79" fill="none" stroke="#75433C" stroke-width="2.5"/>
+  </g>
+  <!-- 11: spare waving child -->
+  <g transform="translate(384 256)" stroke="#3B3944" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="64" cy="113" rx="31" ry="8" fill="#456C4B" opacity=".18" stroke="none"/>
+    <path d="M45 94 L43 108 Q50 114 60 109 L61 96Z" fill="#7C6BC6"/><path d="M67 96 L69 108 Q76 114 86 107 L80 94Z" fill="#7C6BC6"/>
+    <path d="M42 59 Q64 47 86 59 L91 94 Q64 107 37 94Z" fill="#7C6BC6"/>
+    <path d="M43 66 Q28 50 28 38 Q33 31 39 40 L53 64" fill="#EBAA7A"/><path d="M85 66 Q97 74 96 88 Q92 94 87 90 L78 75" fill="#EBAA7A"/>
+    <path d="M39 54 Q39 31 64 28 Q90 31 89 55 Q85 70 64 72 Q43 69 39 54Z" fill="#EBAA7A"/>
+    <path d="M39 50 Q35 31 53 24 Q74 17 88 35 L91 49 Q84 42 78 38 Q64 49 42 45Z" fill="#3E2F2A"/>
+    <circle cx="52" cy="54" r="2.7" fill="#3B3944" stroke="none"/><circle cx="76" cy="54" r="2.7" fill="#3B3944" stroke="none"/>
+    <path d="M57 62 Q64 67 71 62" fill="none" stroke="#A6534F" stroke-width="2.6"/>
+  </g>
+</svg>
