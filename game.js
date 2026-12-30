@@ -339,7 +339,7 @@
     const found=state.items.filter(it=>it.done).length;
     const label=state.ready?'Agora falta só mais um passo!':found+' de '+state.items.length+' encontrados';
     roundRect(448,28,250,52,16,'rgba(255,255,248,.9)');ctx.fillStyle='#6e8874';ctx.font='850 12px Nunito,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(label,573,54);
-    state.items.forEach(drawTarget);
+    state.items.forEach((item,index)=>drawTarget(item,index,time));
     if(state.ready&&state.finishZone)drawFinish(state.finishZone,time);
     const bob=state.player.moving&&!reducedMotion?Math.sin(time*.025)*3:Math.sin(time*.002)*1.3;
     sprite(4,state.player.x,state.player.y,88,97,bob);
